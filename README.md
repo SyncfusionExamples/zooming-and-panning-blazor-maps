@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates zooming and panning functionality using the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component in a hosted Blazor WebAssembly application. The implementation focuses on map navigation features that allow users to explore geographic data efficiently through zoom operations and panning interactions. The sample also demonstrates customization of zoom behavior, toolbar options, and navigation settings that improve the user experience when working with large or detailed map datasets.
+This sample demonstrates zooming and panning functionality using the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component in a standalone Blazor WebAssembly (.NET 10) application. The implementation focuses on map navigation features that allow users to explore geographic data efficiently through zoom operations and panning interactions. The sample also demonstrates customization of zoom behavior, toolbar options, and navigation settings that improve the user experience when working with large or detailed map datasets.
 
 **Example**: https://blazor.syncfusion.com/demos/maps/zooming?theme=bootstrap5  
 
@@ -31,10 +31,10 @@ This sample demonstrates zooming and panning functionality using the Syncfusion 
 1. Clone or download this repository.
 2. Open the solution file:
 
-   `ZoomingPanning.sln`
+   `ZoomingPanning.csproj`
 
 3. Restore NuGet packages.
-4. Set the startup project 
+4. Set `ZoomingPanning` as the startup project.
 5. Build the solution.
 6. Run the application using `Ctrl+F5`.
 
